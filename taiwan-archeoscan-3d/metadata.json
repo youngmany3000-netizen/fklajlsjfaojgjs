@@ -1,0 +1,7 @@
+{
+  "name": "Taiwan ArcheoScan 3D",
+  "description": "Scan pottery shards using mobile camera, identify Taiwanese historical periods via AI, reconstruct vessels in 3D, and export for printing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
